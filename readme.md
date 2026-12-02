@@ -1,19 +1,19 @@
 # OOPs - Real Life Usage
 
-This repository contains the C++ programs completed as part of the **Unit II C++ Programming / OOPs activity**.
+This repository contains the C++ programs completed as part of the **Unit I – VI C++ Programming / OOPs activities**.
 
-The programs demonstrate the use of Object-Oriented Programming concepts such as classes, objects, inheritance, abstraction, polymorphism, virtual functions, and other C++ concepts through simple real-life examples.
+The programs demonstrate the use of Object-Oriented Programming concepts such as classes, objects, inheritance, abstraction, polymorphism, virtual functions, operator overloading, file handling, exception handling, templates, and the Standard Template Library (STL) through simple real-life examples.
 
 ## Student Details
 
 | Details              | Information                          |
 | -------------------- | ------------------------------------ |
 | **Student Name**     | Abhishek Sapkale                     |
-| **Roll no.**             | AD2152                              |
-| **PRN**              | 125UAD1349                     |
+| **Roll no.**         | AD2152                               |
+| **PRN**              | 125UAD1349                           |
 | **Class / Division** | SY B.Tech AI & DS – Div A            |
 | **Course Name**      | Object Oriented Programming with C++ |
-| **Unit**             | Unit I, II, III                              |
+| **Units**            | Unit I, II, III, IV, V, VI           |
 
 ---
 
@@ -198,6 +198,176 @@ A media player simulation with Audio, Video, and Image types built on a common M
 
 ---
 
+## Unit IV – Programs
+
+### 1. Student Records Manager
+
+A student records program that writes student details (ID, name, and score) to a CSV file, then reads the file back line by line and rebuilds each record by splitting the comma-separated values.
+
+**Concepts used:**
+
+- Classes and Objects
+- Encapsulation
+- Constructors and Default Constructors
+- File handling (`ofstream`, `ifstream`)
+- CSV reading and writing
+- String streams (`stringstream`)
+- Constant member functions
+
+### 2. System Log Analyzer
+
+A log analysis program that creates a system log file with INFO, WARNING, ERROR, and CRITICAL entries, reads it back, and filters out only the important ERROR and CRITICAL events along with their total count.
+
+**Concepts used:**
+
+- Structures
+- File handling (`ofstream`, `ifstream`)
+- Text file reading line by line
+- String searching (`find`)
+- STL Vector
+- Range-based for loop
+
+### 3. Image Metadata Storage
+
+A binary file program that stores image information such as width, height, and format (PNG, JPEG, WEBP) as raw structure data in a binary file and reads it back to display every image record.
+
+**Concepts used:**
+
+- Structures
+- Binary file handling (`ios::binary`)
+- `read()` and `write()` functions
+- `reinterpret_cast`
+- Character arrays
+
+### MINI_PROJECT : Library Book Management System
+
+A menu-driven library system that stores books in a text file so that data stays saved between runs. The user can add a book, view all books, search by ISBN, issue and return books, update book details, and view an availability report.
+
+**Concepts used:**
+
+- Structures
+- File handling (`ifstream`, `ofstream`)
+- Data persistence with a delimiter-separated text file
+- STL Vector
+- Searching and updating records
+- Duplicate checking
+- Menu-driven programming
+
+---
+
+## Unit V – Programs
+
+### 1. Bank Account with Custom Exception
+
+A bank account program that handles invalid operations safely. A custom `InsufficientFundsException` is thrown when the withdrawal amount is more than the balance, and standard exceptions handle negative deposits or opening balances.
+
+**Concepts used:**
+
+- Exception handling (`try`, `catch`, `throw`)
+- Custom exception class
+- Inheritance from `std::exception`
+- Overriding `what()`
+- Standard exceptions (`invalid_argument`)
+- Multiple catch blocks
+- Classes and Objects
+
+### 2. Generic Sorting Utility
+
+A generic sorting program using function templates. The same `sortItems` and `displayItems` functions sort and display a list of integer IDs, decimal scores, and city names without rewriting the code for each type.
+
+**Concepts used:**
+
+- Function templates
+- Generic programming
+- Templates with STL Vector
+- Sorting logic
+- Range-based for loop
+
+### 3. Generic Stack
+
+A stack class built with a class template that works for both integers and strings, such as a stack of numbers and a stack of editor commands. It throws exceptions on stack overflow and underflow.
+
+**Concepts used:**
+
+- Class templates
+- Dynamic memory allocation
+- Destructor
+- Deleted copy constructor and copy assignment
+- Exception handling (`overflow_error`, `underflow_error`, `invalid_argument`)
+- `explicit` constructor
+
+### MINI_PROJECT : Dynamic Array
+
+A generic dynamic array class template that supports insert, remove, get by index, size, and display. It uses exceptions to report an invalid capacity, a full array, and an out-of-range index.
+
+**Concepts used:**
+
+- Class templates
+- Dynamic memory allocation
+- Destructor
+- Exception handling (`invalid_argument`, `overflow_error`, `out_of_range`)
+- Bounds checking
+- Element shifting on deletion
+
+---
+
+## Unit VI – Programs
+
+### 1. Employee Data Manager
+
+An employee data program that sorts employees by age, finds the salary of a particular employee using a map, and identifies the highest-paid employee.
+
+**Concepts used:**
+
+- STL Vector
+- STL Map
+- Lambda expressions
+- `sort()` with custom comparison
+- `max_element()`
+- Iterators and `find()`
+
+### 2. Web Server Request Counter
+
+A web server log analysis program that counts how many requests each IP address made and displays the IP addresses ranked from the most active to the least active.
+
+**Concepts used:**
+
+- STL Map
+- STL Vector of pairs
+- Lambda expressions
+- `sort()` with custom comparison
+- Structures
+- Range-based for loop
+
+### 3. Student Marks Statistics
+
+A marks analysis program that calculates the average, minimum, and maximum marks, sorts the marks, finds the top three scores, lists unique marks, and shows the grade distribution (A, B, C, D).
+
+**Concepts used:**
+
+- STL Vector
+- STL Set
+- STL Map
+- STL Priority Queue
+- STL algorithms (`accumulate`, `min_element`, `max_element`, `sort`)
+- Range-based for loop
+
+### MINI_PROJECT : Online Shopping Cart
+
+A shopping system with a product catalog, shopping cart, category list, and featured products ranked by discount. It also supports product search, category-wise cart count, and a final invoice showing the total savings and the final amount.
+
+**Concepts used:**
+
+- STL Map
+- STL Vector
+- STL Set
+- STL Priority Queue with custom comparator
+- Lambda expressions
+- STL algorithms (`sort`, `find_if`, `count_if`)
+- Structures
+
+---
+
 ## Concepts Covered
 
 ### Unit I
@@ -234,58 +404,104 @@ A media player simulation with Audio, Video, and Image types built on a common M
 - Smart Pointers
 - Dynamic Memory Allocation
 - Real-life application of OOP concepts
+
+### Unit IV
+
+- Text File Handling (`ifstream`, `ofstream`)
+- CSV Reading and Writing
+- String Streams
+- Binary File Handling (`read()`, `write()`)
+- Data Persistence
+- Structures
+- STL Vector
+
+### Unit V
+
+- Exception Handling (`try`, `catch`, `throw`)
+- Custom Exception Classes
+- Standard Exceptions
+- Function Templates
+- Class Templates
+- Generic Programming
+- Dynamic Memory Allocation
+
+### Unit VI
+
+- STL Containers (`vector`, `map`, `set`, `priority_queue`)
+- STL Algorithms (`sort`, `find_if`, `count_if`, `accumulate`, `min_element`, `max_element`)
+- Lambda Expressions
+- Iterators
+- Custom Comparators
+
 ---
 
 ## Repository Structure
 
 ```text
-OOPS-real-life-usage/
+real_life_applications/
 │
 ├── README.md
 ├── .gitignore
 │
-├── Unit_1/
-│   │
-│   ├── Program_01/
-│   ├── Program_02/
-│   ├── Program_03/
+├── UNIT_1/
+│   ├── Program_1/
+│   ├── Program_2/
+│   ├── program_3/
 │   └── mini_project/
 │
-├── Unit_2/
-│   │
-│   ├── Program_01/
-│   ├── Program_02/
-│   ├── Program_03/
+├── UNIT_2/
+│   ├── Program_1/
+│   ├── Program_2/
+│   ├── Program_3/
 │   └── mini_project/
 │
-└── Unit_3/
-    │
-    ├── Program_01/
-    ├── Program_02/
-    ├── Program_03/
+├── UNIT_3/
+│   ├── Program_1/
+│   ├── Program_2/
+│   ├── program_3/
+│   └── mini_project/
+│
+├── UNIT_4/
+│   ├── Program_1/
+│   ├── Program_2/
+│   ├── Program_3/
+│   └── mini_project/
+│
+├── UNIT_5/
+│   ├── Program_1/
+│   ├── Program_2/
+│   ├── Program_3/
+│   └── mini_project/
+│
+└── UNIT_6/
+    ├── Program_1/
+    ├── Program_2/
+    ├── Program_3/
     └── mini_project/
 ```
 
-Each program contains its corresponding C++ source code.
+Each program folder contains its C++ source code and a screenshot of its output. Unit IV folders also contain the data files created or used by the programs (`student_data.csv`, `system.log`, `image_data.bin`, `books.txt`).
 
 ---
 
 ## How to Run
 
 1. Clone or download this repository.
-2. Open the required `.cpp` file.
-3. Compile the program using a C++ compiler.
-4. Run the generated executable.
+2. Open the folder of the required program.
+3. Compile the `.cpp` file using a C++ compiler.
+4. Run the generated executable from inside the same folder.
 
 Example:
 
 ```bash
-g++ program.cpp -o program
-./program
+g++ -std=c++17 program_1.cpp -o program_1
+./program_1
 ```
+
+> **Note:** Unit IV programs read and write files using relative paths, so they must be run from their own program folder.
 
 ---
 
 ## Purpose
 
-The purpose of this repository is to implement and understand **Object-Oriented Programming concepts in C++ using real-life examples** as part of the Unit II C++ programming activity.
+The purpose of this repository is to implement and understand **Object-Oriented Programming concepts in C++ using real-life examples** as part of the Unit I – VI C++ programming activities.
